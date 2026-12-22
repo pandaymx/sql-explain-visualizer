@@ -1,0 +1,35 @@
+{
+  "name": "sql-explain-visualizer",
+  "version": "1.0.0",
+  "private": false,
+  "license": "LicenseRef-MITNC-1.0",
+  "homepage": "https://pandaymx.github.io/sql-explain-visualizer/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pandaymx/sql-explain-visualizer.git"
+  },
+  "type": "module",
+  "description": "PostgreSQL 18 EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) 零上传纯前端火焰图、Buffer 命中率诊断与 CREATE INDEX CONCURRENTLY 索引顾问",
+  "scripts": {
+    "dev": "vite --port 4190",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --port 4190",
+    "test": "bun test",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write ."
+  },
+  "dependencies": {
+    "lucide-react": "^1.59.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.11",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.4.4"
+  }
+}
