@@ -1,6 +1,7 @@
 # sql-explain-visualizer
 
 [![License](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](LICENSE)
+[![CI](https://github.com/pandaymx/sql-explain-visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/pandaymx/sql-explain-visualizer/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Demo-GitHub%20Pages-blue.svg)](https://pandaymx.github.io/sql-explain-visualizer/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-336791.svg)](https://www.postgresql.org/)
 
